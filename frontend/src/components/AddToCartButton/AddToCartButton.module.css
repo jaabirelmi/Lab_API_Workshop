@@ -1,0 +1,27 @@
+.button {
+  background-color: var(--color-scarlet, #bb0000);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.button:hover {
+  background-color: #9a0000;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.added {
+  background-color: #2e7d32;
+}
+
+.added:hover {
+  background-color: #1b5e20;
+}

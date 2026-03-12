@@ -32,6 +32,9 @@
   position: relative;
   padding: 0.25rem;
   line-height: 1;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
 }
 
 .cartButton:hover {
